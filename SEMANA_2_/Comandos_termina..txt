@@ -1,0 +1,11 @@
+Nombre del estudiante: Sair Cassiani
+
+Comandos usados en clase:
+
+. git clone.
+. cd.
+. gig branch.
+. Mkdir.
+. git status.
+. git commit.
+. git push.

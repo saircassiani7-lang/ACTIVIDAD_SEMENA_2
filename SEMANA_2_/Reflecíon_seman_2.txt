@@ -1,0 +1,8 @@
+Actividad_seman2
+Nobre: SAIR CASSIAI ROCHA.
+
+¿Por qué es importante para un desarrollador saber usar la terminal para navegar y organizar archivos dentro de un proyecto?
+
+Respueta:
+
+Es importate que nosotros como programadores saber uasr las terminal, ya que no permite obtimisar tiempo de trabajo si sabemos cuales son los comandos, podemso genarar una extructura de trabajo más organizada, podemos generar nuevas funciones, animaciones y agregar nuevas caracteristicas a nustro proyecto, con el objetivo de que nuestro proyecto tenga la informacion clara y especicica para no genera decinformacion para resolver las dudas de nuetras comunides.
